@@ -7,7 +7,7 @@
 
 - 📫 How to reach me **vikalptomar100@gmail.com**
 
-- 🔭 Portfolio **https://vikalp.qd.je**
+- 🔭 Portfolio **https://vikalptomar.vercel.app**
 
 - 📄 Know about my experiences [https://drive.google.com/file/d/105Au4LEJAUc2LUgnM8mP49ufUGI6atWD/view?usp=drive_link](https://drive.google.com/file/d/105Au4LEJAUc2LUgnM8mP49ufUGI6atWD/view?usp=drive_link)
 - 
